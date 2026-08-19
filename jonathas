@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meu Blog Tech</title>
+  <style>
+    /* Reset bÃ¡sico para tirar margens padrÃ£o */
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, sans-serif;
+      background-color: #0f172a;
+      color: #f8fafc;
+      padding: 20px;
+    }
+
+    /* 1. Header com Flexbox */
+    .header {
+      display: flex; /* Ativa o Flexbox */
+      justify-content: space-between; /* EspaÃ§a o tÃ­tulo dos links */
+      align-items: center; /* Alinha verticalmente ao centro */
+      padding: 20px 30px;
+      background-color: #1e293b;
+      border-radius: 10px;
+      margin-bottom: 30px;
+    }
+
+    .nav-links {
+      display: flex; /* Flexbox para alinhar os itens do menu em linha */
+      gap: 20px; /* EspaÃ§amento entre os links */
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    /* 2. Container Principal do Blog com Flexbox */
+    .blog-container {
+      display: flex; /* Ativa o Flexbox */
+      flex-wrap: wrap; /* Permite que os cards pulem de linha no celular */
+      gap: 24px; /* EspaÃ§o entre os cards */
+      justify-content: center; /* Centraliza os cards */
+    }
+
+    /* 3. Card do Artigo com Flexbox */
+    .card {
+      background-color: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      width: 300px;
+      padding: 24px;
+
+      display: flex; /* Flexbox interno no card */
+      flex-direction: column; /* Organiza os elementos em coluna */
+      justify-content: space-between; /* Empurra o botÃ£o 'Ler mais' para o rodapÃ© */
+    }
+
+    .tag {
+      align-self: flex-start; /* Alinha a tag apenas ao inÃ­cio do topo */
+      background-color: #0284c7;
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: bold;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 12px;
+    }
+
+    .card h3 {
+      font-size: 20px;
+      margin-bottom: 10px;
+      color: #f8fafc;
+    }
+
+    .card p {
+      color: #94a3b8;
+      font-size: 14px;
+      line-height: 1.5;
+      margin-bottom: 20px;
+    }
+
+    .btn {
+      align-self: flex-start;
+      background-color: #38bdf8;
+      color: #0f172a;
+      text-decoration: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background 0.2s ease-in-out;
+    }
+
+    .btn:hover {
+      background-color: #7dd3fc;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <h2>TechBlogâš¡</h2>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="#">InÃ­cio</a></li>
+        <li><a href="#">Artigos</a></li>
+        <li><a href="#">Sobre</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="blog-container">
+
+    <article class="card">
+      <div>
+        <span class="tag">HTML & CSS</span>
+        <h3>Dominando o Flexbox</h3>
+        <p>Entenda como alinhar e distribuir elementos na tela de forma simples e altamente responsiva.</p>
+      </div>
+      <a href="#" class="btn">Ler mais</a>
+    </article>
+
+    <article class="card">
+      <div>
+        <span class="tag">JAVASCRIPT</span>
+        <h3>Interatividade Web</h3>
+        <p>Aprenda a dar vida ao seu site aplicando eventos e manipulando a DOM com JS puro.</p>
+      </div>
+      <a href="#" class="btn">Ler mais</a>
+    </article>
+
+    <article class="card">
+      <div>
+        <span class="tag">DESIGN</span>
+        <h3>UI/UX para Desenvolvedores</h3>
+        <p>Dicas fundamentais de contraste, tipografia e espaÃ§amento para deixar seu blog profissional.</p>
+      </div>
+      <a href="#" class="btn">Ler mais</a>
+    </article>
+
+  </main>
+
+</body>
+</html>
